@@ -25,15 +25,29 @@ FIBO, KMUTT · วิศวกรรมหุ่นยนต์และระ�
 
 ## Tech stack
 
-| ด้าน | เครื่องมือ |
-|---|---|
-| ภาษา | C, C++, Python, MATLAB |
-| Embedded | STM32, ESP32, ESP8266, Arduino |
-| การสื่อสาร | UART, SPI, I2C, CAN, Modbus RTU, LoRa / LoRaWAN, Wi-Fi |
-| Control | Cascade PID, Kalman filter, system identification, trajectory planning, Simulink |
-| Robotics และ simulation | ROS 2, MoveIt 2, Gazebo, MuJoCo |
-| Perception และข้อมูล 3D | OpenCV, Open3D, point clouds, NumPy, SciPy |
-| Web และข้อมูล | Flask, FastAPI, SQLite, SQLAlchemy, Plotly Dash |
+| ด้าน | เครื่องมือ | ใช้ในงาน |
+|---|---|---|
+| ภาษา | C | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+|  | C++ | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), CanSat, เกมใน terminal |
+|  | Python | [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis), [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+|  | MATLAB, Simulink | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot), lab ระบบควบคุม |
+| Embedded | STM32 | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot), lab เซนเซอร์ |
+|  | ESP32 (Arduino) | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), CanSat |
+|  | ESP8266 (Arduino) | ระบบดูแลรังชันโรง |
+| การสื่อสาร | UART | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+|  | SPI, I2C | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), ระบบดูแลรังชันโรง |
+|  | CAN, Modbus RTU | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+|  | LoRa / LoRaWAN | CanSat, ระบบดูแลรังชันโรง |
+| Control | Cascade PID, Kalman filter, system identification, trajectory planning | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+| Robotics และ simulation | MuJoCo | [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis) |
+|  | ROS 2, MoveIt 2, Gazebo | ต้นแบบ Physical AI |
+| Perception และข้อมูล 3D | Open3D, point clouds | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO) |
+|  | OpenCV | ต้นแบบ Physical AI |
+|  | NumPy, SciPy | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis) (NumPy), [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) (NumPy) |
+| Web และข้อมูล | Flask, SQLite, SQLAlchemy | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO) |
+|  | Plotly Dash | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+
+<sub>งานที่ไม่มีลิงก์อยู่ใน repo แบบ private</sub>
 
 ---
 

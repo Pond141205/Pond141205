@@ -25,15 +25,29 @@ I build robots from low-level motor control to the software on top: microcontrol
 
 ## Tech stack
 
-| Area | Tools |
-|---|---|
-| Languages | C, C++, Python, MATLAB |
-| Embedded | STM32, ESP32, ESP8266, Arduino |
-| Communication | UART, SPI, I2C, CAN, Modbus RTU, LoRa / LoRaWAN, Wi-Fi |
-| Control | Cascade PID, Kalman filter, system identification, trajectory planning, Simulink |
-| Robotics and simulation | ROS 2, MoveIt 2, Gazebo, MuJoCo |
-| Perception and 3D data | OpenCV, Open3D, point clouds, NumPy, SciPy |
-| Web and data | Flask, FastAPI, SQLite, SQLAlchemy, Plotly Dash |
+| Area | Tools | Used in |
+|---|---|---|
+| Languages | C | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+|  | C++ | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), CanSat, terminal game |
+|  | Python | [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis), [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+|  | MATLAB, Simulink | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot), control systems lab |
+| Embedded | STM32 | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot), sensor lab |
+|  | ESP32 (Arduino) | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), CanSat |
+|  | ESP8266 (Arduino) | bee hive monitor |
+| Communication | UART | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+|  | SPI, I2C | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), bee hive monitor |
+|  | CAN, Modbus RTU | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+|  | LoRa / LoRaWAN | CanSat, bee hive monitor |
+| Control | Cascade PID, Kalman filter, system identification, trajectory planning | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+| Robotics and simulation | MuJoCo | [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis) |
+|  | ROS 2, MoveIt 2, Gazebo | Physical AI prototype |
+| Perception and 3D data | Open3D, point clouds | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO) |
+|  | OpenCV | Physical AI prototype |
+|  | NumPy, SciPy | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis) (NumPy), [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) (NumPy) |
+| Web and data | Flask, SQLite, SQLAlchemy | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO) |
+|  | Plotly Dash | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
+
+<sub>Projects without a link are in private repositories.</sub>
 
 ---
 
