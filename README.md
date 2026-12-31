@@ -40,9 +40,7 @@ I build robots from low-level motor control to the software on top: microcontrol
 |  | LoRa / LoRaWAN | CanSat, bee hive monitor |
 | Control | Cascade PID, Kalman filter, system identification, trajectory planning | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
 | Robotics and simulation | MuJoCo | [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis) |
-|  | ROS 2, MoveIt 2, Gazebo | Physical AI prototype |
 | Perception and 3D data | Open3D, point clouds | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO) |
-|  | OpenCV | Physical AI prototype |
 |  | NumPy, SciPy | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis) (NumPy), [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) (NumPy) |
 | Web and data | Flask, SQLite, SQLAlchemy | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO) |
 |  | Plotly Dash | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
