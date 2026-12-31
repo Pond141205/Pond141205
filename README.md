@@ -1,10 +1,12 @@
 <div align="center">
 
-# Theeranon Thummachotvarasiri
+<img src="assets/photo.jpg" width="140" alt="Theeranon Thummachotvarasiri">
+
+# Theeranon Thummachotvarasiri (Pond)
 
 ### Robotics student focusing on Physical AI and humanoids
 
-FIBO, KMUTT · Robotics and Automation Engineering · Bangkok
+FIBO, KMUTT · Robotics and Automation Engineering, 3rd year · Bangkok
 
 [![Email](https://img.shields.io/badge/Email-masterpond11%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:masterpond11@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-theeranon--t-0A66C2?style=flat)](https://www.linkedin.com/in/theeranon-t)
@@ -15,7 +17,7 @@ FIBO, KMUTT · Robotics and Automation Engineering · Bangkok
 
 ## About
 
-I work from the control loop up: firmware, sensing, simulation and the software around them.
+I work from the control loop up: firmware, sensing, simulation and the software around them. I also lead teams and mentor.
 
 **Interests:** humanoids, reinforcement learning, autonomous systems  
 **Stack:** C, C++, Python, MATLAB · STM32, ESP32 · MuJoCo, Simulink, Flask
@@ -50,7 +52,13 @@ A pan-tilt scanner inside a cement silo, a Flask server that turns the point clo
 
 ---
 
-## Contact
+## Leadership and competitions
 
-- **Email:** [masterpond11@gmail.com](mailto:masterpond11@gmail.com)
-- **LinkedIn:** [theeranon-t](https://www.linkedin.com/in/theeranon-t)
+- **CanSat-Rocket Thailand (UNISEC Thailand):** team leader and core developer, 2023 to 2024 (ESP32 and LoRa firmware and ground station). National Aerodynamic Award 2023, Honorable Mention 2024.
+- **Technical mentor** for CanSat-Rocket Thailand national finalists, 2025 to 2026.
+- **[BTPrompt](https://github.com/BTPrompt):** team lead and backend developer, JUMP Thailand Hackathon 2026.
+
+## Also built
+
+- **Stingless bee hive monitor:** Peltier cooling with ESP8266, data over LoRaWAN to a web dashboard.
+- **Squash ball hitting machine:** motor control in pure logic circuits (NOR, AND, SR latch, 555), with no microcontroller.
