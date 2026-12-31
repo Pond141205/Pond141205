@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** | [ไทย](README_TH.md)
+
 <img src="assets/photo.jpg" width="140" alt="Theeranon Thummachotvarasiri">
 
 # Theeranon Thummachotvarasiri (Pond)
