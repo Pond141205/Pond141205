@@ -1,9 +1,26 @@
+<div align="center">
+
 # Theeranon Thummachotvarasiri
 
-**Robotics student focusing on Physical AI and humanoids.** I study Robotics and Automation Engineering at FIBO, KMUTT in Bangkok, and work from the control loop up: firmware, sensing, simulation and the software around them.
+### Robotics student focusing on Physical AI and humanoids
+
+FIBO, KMUTT · Robotics and Automation Engineering · Bangkok
+
+[![Email](https://img.shields.io/badge/Email-masterpond11%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:masterpond11@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-theeranon--t-0A66C2?style=flat)](https://www.linkedin.com/in/theeranon-t)
+
+</div>
+
+---
+
+## About
+
+I work from the control loop up: firmware, sensing, simulation and the software around them.
 
 **Interests:** humanoids, reinforcement learning, autonomous systems  
 **Stack:** C, C++, Python, MATLAB · STM32, ESP32 · MuJoCo, Simulink, Flask
+
+---
 
 ## Selected work
 
@@ -30,3 +47,10 @@ A pan-tilt scanner inside a cement silo, a Flask server that turns the point clo
 **Result:** 96.65% to 98.45% accuracy in lab tests on a small model silo, as reported in our project presentation.
 
 <img src="https://raw.githubusercontent.com/Pond141205/FRA261-262_SISMO/main/docs/images/point-clouds.jpg" width="600" alt="Point clouds of three surface shapes">
+
+---
+
+## Contact
+
+- **Email:** [masterpond11@gmail.com](mailto:masterpond11@gmail.com)
+- **LinkedIn:** [theeranon-t](https://www.linkedin.com/in/theeranon-t)
