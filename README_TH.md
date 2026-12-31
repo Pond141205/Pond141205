@@ -19,10 +19,21 @@ FIBO, KMUTT · วิศวกรรมหุ่นยนต์และระ�
 
 ## เกี่ยวกับผม
 
-ผมทำงานตั้งแต่ control loop ขึ้นไป ทั้ง firmware, sensing, simulation และ software รอบ ๆ ระบบ รวมถึงเป็นหัวหน้าทีมและ mentor
+ผมทำหุ่นยนต์ตั้งแต่ระดับล่างคือการคุมมอเตอร์ ไปจนถึง software ชั้นบน ทั้ง firmware บน microcontroller, sensor, simulation และ web dashboard รวมถึงเป็นหัวหน้าทีมและ mentor
 
-**ความสนใจ:** humanoids, reinforcement learning, autonomous systems  
-**Stack:** C, C++, Python, MATLAB · STM32, ESP32 · MuJoCo, Simulink, Flask
+**ความสนใจ:** humanoids, reinforcement learning, autonomous systems
+
+## Tech stack
+
+| ด้าน | เครื่องมือ |
+|---|---|
+| ภาษา | C, C++, Python, MATLAB |
+| Embedded | STM32, ESP32, ESP8266, Arduino |
+| การสื่อสาร | UART, SPI, I2C, CAN, Modbus RTU, LoRa / LoRaWAN, Wi-Fi |
+| Control | Cascade PID, Kalman filter, system identification, trajectory planning, Simulink |
+| Robotics และ simulation | ROS 2, MoveIt 2, Gazebo, MuJoCo |
+| Perception และข้อมูล 3D | OpenCV, Open3D, point clouds, NumPy, SciPy |
+| Web และข้อมูล | Flask, FastAPI, SQLite, SQLAlchemy, Plotly Dash |
 
 ---
 

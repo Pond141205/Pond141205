@@ -19,10 +19,21 @@ FIBO, KMUTT · Robotics and Automation Engineering, 3rd year · Bangkok
 
 ## About
 
-I work from the control loop up: firmware, sensing, simulation and the software around them. I also lead teams and mentor.
+I build robots from low-level motor control to the software on top: microcontroller firmware, sensors, simulation and web dashboards. I also lead teams and mentor.
 
-**Interests:** humanoids, reinforcement learning, autonomous systems  
-**Stack:** C, C++, Python, MATLAB · STM32, ESP32 · MuJoCo, Simulink, Flask
+**Interests:** humanoids, reinforcement learning, autonomous systems
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Languages | C, C++, Python, MATLAB |
+| Embedded | STM32, ESP32, ESP8266, Arduino |
+| Communication | UART, SPI, I2C, CAN, Modbus RTU, LoRa / LoRaWAN, Wi-Fi |
+| Control | Cascade PID, Kalman filter, system identification, trajectory planning, Simulink |
+| Robotics and simulation | ROS 2, MoveIt 2, Gazebo, MuJoCo |
+| Perception and 3D data | OpenCV, Open3D, point clouds, NumPy, SciPy |
+| Web and data | Flask, FastAPI, SQLite, SQLAlchemy, Plotly Dash |
 
 ---
 
