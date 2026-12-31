@@ -80,7 +80,7 @@ A pan-tilt scanner inside a cement silo, a Flask server that turns the point clo
 
 ## Freelance work
 
-**[TechForge Prototype on Fastwork](https://fastwork.co/user/techforge_p):** a team shop for circuit and PCB design and fabrication, IoT and embedded projects, and 3D printing for students. 8 orders, rated 4.9 from 5 reviews (as of January 2027).
+**[TechForge Prototype on Fastwork](https://fastwork.co/user/techforge_p):** my freelance shop, which I run on my own. Circuit and PCB design and fabrication, IoT and embedded projects, and 3D printing for students. 8 PCB orders, rated 4.9 from 5 reviews (as of January 2027).
 
 ## Leadership and competitions
 

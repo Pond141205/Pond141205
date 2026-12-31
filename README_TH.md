@@ -80,7 +80,7 @@ scanner แบบ pan-tilt ในไซโลปูน, Flask server ที่�
 
 ## งาน freelance
 
-**[TechForge Prototype บน Fastwork](https://fastwork.co/user/techforge_p)** ร้านแบบทีมที่รับออกแบบวงจรและผลิตแผ่น PCB, IoT / embedded และ 3D print สำหรับนักศึกษา มี 8 ออเดอร์ คะแนน 4.9 จาก 5 รีวิว (ข้อมูล ณ มกราคม 2027)
+**[TechForge Prototype บน Fastwork](https://fastwork.co/user/techforge_p)** ร้าน freelance ของผมเอง ทำคนเดียวทั้งหมด รับออกแบบวงจรและผลิตแผ่น PCB, IoT / embedded และ 3D print สำหรับนักศึกษา มีงาน PCB 8 ออเดอร์ คะแนน 4.9 จาก 5 รีวิว (ข้อมูล ณ มกราคม 2027)
 
 ## ภาวะผู้นำและการแข่งขัน
 
