@@ -58,7 +58,6 @@ scanner แบบ pan-tilt ในไซโลปูน, Flask server ที่�
 
 - **CanSat-Rocket Thailand (UNISEC Thailand):** หัวหน้าทีมและนักพัฒนาหลัก ปี 2023–2024 (firmware ESP32/LoRa และ ground station) ได้รางวัล National Aerodynamic Award 2023 และ Honorable Mention 2024
 - **Technical mentor** ให้ทีมรอบชิงระดับประเทศของ CanSat-Rocket Thailand ปี 2025–2026
-- **[BTPrompt](https://github.com/BTPrompt):** team lead และ backend developer ใน JUMP Thailand Hackathon 2026
 
 ## ผลงานอื่น
 

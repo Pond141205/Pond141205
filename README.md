@@ -58,7 +58,6 @@ A pan-tilt scanner inside a cement silo, a Flask server that turns the point clo
 
 - **CanSat-Rocket Thailand (UNISEC Thailand):** team leader and core developer, 2023 to 2024 (ESP32 and LoRa firmware and ground station). National Aerodynamic Award 2023, Honorable Mention 2024.
 - **Technical mentor** for CanSat-Rocket Thailand national finalists, 2025 to 2026.
-- **[BTPrompt](https://github.com/BTPrompt):** team lead and backend developer, JUMP Thailand Hackathon 2026.
 
 ## Also built
 
