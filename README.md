@@ -40,6 +40,7 @@ I build robots from low-level motor control to the software on top: microcontrol
 |  | LoRa / LoRaWAN | CanSat, bee hive monitor |
 | Control | Cascade PID, Kalman filter, system identification, trajectory planning | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
 | Robotics and simulation | MuJoCo | [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis) |
+| Hardware | PCB design | [freelance orders](https://fastwork.co/user/techforge_p) |
 | Perception and 3D data | Open3D, point clouds | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO) |
 |  | NumPy, SciPy | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis) (NumPy), [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) (NumPy) |
 | Web and data | Flask, SQLite, SQLAlchemy | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO) |
@@ -76,6 +77,10 @@ A pan-tilt scanner inside a cement silo, a Flask server that turns the point clo
 <img src="https://raw.githubusercontent.com/Pond141205/FRA261-262_SISMO/main/docs/images/point-clouds.jpg" width="600" alt="Point clouds of three surface shapes">
 
 ---
+
+## Freelance work
+
+**[TechForge Prototype on Fastwork](https://fastwork.co/user/techforge_p):** a team shop for circuit and PCB design and fabrication, IoT and embedded projects, and 3D printing for students. 8 orders, rated 4.9 from 5 reviews (as of January 2027).
 
 ## Leadership and competitions
 

@@ -40,6 +40,7 @@ FIBO, KMUTT · วิศวกรรมหุ่นยนต์และระ�
 |  | LoRa / LoRaWAN | CanSat, ระบบดูแลรังชันโรง |
 | Control | Cascade PID, Kalman filter, system identification, trajectory planning | [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) |
 | Robotics และ simulation | MuJoCo | [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis) |
+| ฮาร์ดแวร์ | PCB design | [งาน freelance](https://fastwork.co/user/techforge_p) |
 | Perception และข้อมูล 3D | Open3D, point clouds | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO) |
 |  | NumPy, SciPy | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO), [G1 load analysis](https://github.com/Pond141205/g1-motor-load-analysis) (NumPy), [1-DOF robot](https://github.com/Pond141205/FRA262-263_1-DOF-robot) (NumPy) |
 | Web และข้อมูล | Flask, SQLite, SQLAlchemy | [SISMO](https://github.com/Pond141205/FRA261-262_SISMO) |
@@ -76,6 +77,10 @@ scanner แบบ pan-tilt ในไซโลปูน, Flask server ที่�
 <img src="https://raw.githubusercontent.com/Pond141205/FRA261-262_SISMO/main/docs/images/point-clouds.jpg" width="600" alt="Point clouds of three surface shapes">
 
 ---
+
+## งาน freelance
+
+**[TechForge Prototype บน Fastwork](https://fastwork.co/user/techforge_p)** ร้านแบบทีมที่รับออกแบบวงจรและผลิตแผ่น PCB, IoT / embedded และ 3D print สำหรับนักศึกษา มี 8 ออเดอร์ คะแนน 4.9 จาก 5 รีวิว (ข้อมูล ณ มกราคม 2027)
 
 ## ภาวะผู้นำและการแข่งขัน
 
